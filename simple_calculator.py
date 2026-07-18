@@ -1,0 +1,12 @@
+a=int(input("enter number"))
+b=int(input("enter number"))
+sum=a+b
+sub=a-b
+mul=a*b
+div=a/b
+remainder=a%b
+print(f"addition of {a} and {b}={sum}")
+print(f"substraction of {a} and {b}={sub}")
+print(f"multiplication of {a} and {b}={mul}")
+print(f"divition of {a} and {b}={div}")
+print(f"remainder of {a} and {b}={remainder}")
