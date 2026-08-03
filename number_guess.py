@@ -1,24 +1,14 @@
-'''import random
-num=random.randint(1,100)
-
-while True:
-    guess=int(input("enter a guessing number"))
-    if num==guess:
-        print("wow you guessed correctly")
-        break
-    else:
-        print("please another guess number")
-'''
-
 import random
-num=random.randint(1,100)
-print(num)
+secret_number = random.randint(1, 100)
+print(secret_number)  # For testing purposes, you can remove this line in production
+attempts = 0
 while True:
-    guess=int(input("enter a guessing number"))
-    if num==guess:
-        print("wow you guessed correctly")
-        break
-    elif num<guess:
-        print("you guessed greater than num")
+    guess = int(input("Guess the number between 1 and 100: "))
+    attempts += 1
+    if guess < secret_number:
+        print("number guessed is less than the secret number! Try again.")
+    elif guess > secret_number:
+        print("number guessed is greater than the secret number! Try again.")
     else:
-        print("you guessed less than num")
+        print(f"Congratulations! You've guessed the number {secret_number} in {attempts} attempts.")
+        break
